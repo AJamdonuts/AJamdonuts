@@ -25,9 +25,10 @@
 
 
 
-<img src="assets/top_breed.png?ts=20261220" alt="Top Dog Breed" width="300" height="auto"/>
+<img src="assets/top_breed.png?ts=20261221" alt="Top Dog Breed" width="300" height="auto"/>
 
-🐾 Most uploaded dog breed today (2026-12-20): Affenpinscher
+🐾 Most uploaded dog breed today (2026-12-21): Affenpinscher
+
 
 
 
